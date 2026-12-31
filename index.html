@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orniya Zeidan — Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Personal neo-brutalist developer portfolio for Orniya Zeidan, a Software Engineering student specializing in backend development."
+    />
+    <meta property="og:title" content="Orniya Zeidan — Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Personal neo-brutalist developer portfolio for Orniya Zeidan, a Software Engineering student specializing in backend development."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#FFFFFF" id="meta-theme-color" />
+
+    <!-- Minimal geometric monogram favicon -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111111'/%3E%3Crect x='4' y='4' width='56' height='56' fill='none' stroke='%23FFFFFF' stroke-width='3'/%3E%3Ctext x='32' y='42' font-family='sans-serif' font-weight='700' font-size='28' text-anchor='middle' fill='%23FFFFFF'%3EOZ%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Typography: Space Grotesk (headings) & Inter (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Apply saved or system theme before first paint to prevent flash -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('orniya-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
+          document.documentElement.setAttribute('data-theme', theme);
+          var meta = document.getElementById('meta-theme-color');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#111111' : '#FFFFFF');
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      })();
+    </script>
+
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand-logo">ORNIYA.</a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#home" class="nav-link is-active" data-nav-link="home" aria-current="page">Home</a>
+          <a href="#about" class="nav-link" data-nav-link="about">About</a>
+          <a href="#skills" class="nav-link" data-nav-link="skills">Skills</a>
+          <a href="#projects" class="nav-link" data-nav-link="projects">Projects</a>
+          <a href="#contact" class="nav-link" data-nav-link="contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Switch to dark theme"
+            aria-pressed="false"
+            title="Toggle light and dark theme"
+          >
+            <span class="theme-toggle-icon" id="theme-toggle-icon" aria-hidden="true"></span>
+            <span class="theme-toggle-label" id="theme-toggle-label">DARK</span>
+          </button>
+
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <span id="menu-toggle-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square">
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+              </svg>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+        <div class="container mobile-nav-inner">
+          <a href="#home" class="mobile-nav-link is-active" data-nav-link="home" aria-current="page">Home</a>
+          <a href="#about" class="mobile-nav-link" data-nav-link="about">About</a>
+          <a href="#skills" class="mobile-nav-link" data-nav-link="skills">Skills</a>
+          <a href="#projects" class="mobile-nav-link" data-nav-link="projects">Projects</a>
+          <a href="#contact" class="mobile-nav-link" data-nav-link="contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- HERO SECTION -->
+      <section id="home" class="section hero-section" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="hero-kicker">HELLO, WORLD! I'M</p>
+
+            <h1 id="hero-title" class="hero-title">ORNIYA<br />ZEIDAN.</h1>
+
+            <p class="hero-role">Backend Developer &amp; Software Engineer</p>
+
+            <p class="hero-intro">
+              I build practical software solutions, develop backend systems, and enjoy understanding how things work beneath the surface.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">
+                <span>View Projects</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+
+            <div class="hero-socials" aria-label="Social profiles">
+              <a
+                href="#github-placeholder"
+                class="social-icon-btn"
+                data-link-key="github"
+                aria-label="GitHub profile (placeholder link)"
+                title="GitHub profile"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                </svg>
+                <span class="sr-only">GitHub</span>
+              </a>
+
+              <a
+                href="#linkedin-placeholder"
+                class="social-icon-btn"
+                data-link-key="linkedin"
+                aria-label="LinkedIn profile (placeholder link)"
+                title="LinkedIn profile"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                </svg>
+                <span class="sr-only">LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Typographic Editorial Feature Panel (no fake stats or screenshots) -->
+          <aside class="hero-panel" aria-label="Developer profile summary">
+            <div class="hero-panel-top">
+              <span class="hero-panel-label">PROFILE</span>
+              <span class="hero-panel-index">01</span>
+            </div>
+
+            <div class="hero-monogram" aria-hidden="true">OZ.</div>
+
+            <dl class="hero-spec-list">
+              <div class="hero-spec-row">
+                <dt>Focus</dt>
+                <dd>Backend Development</dd>
+              </div>
+              <div class="hero-spec-row">
+                <dt>Core Stack</dt>
+                <dd>Node.js · PostgreSQL · Prisma</dd>
+              </div>
+              <div class="hero-spec-row">
+                <dt>Discipline</dt>
+                <dd>Software Engineering Student</dd>
+              </div>
+              <div class="hero-spec-row">
+                <dt>Interests</dt>
+                <dd>APIs &amp; Database Systems</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ABOUT SECTION -->
+      <section id="about" class="section" aria-labelledby="about-title">
+        <div class="container">
+          <div class="section-grid-about">
+            <div class="section-heading-col">
+              <p class="section-eyebrow">01 · Introduction</p>
+              <h2 id="about-title" class="section-heading">GET TO KNOW ME.</h2>
+            </div>
+
+            <div class="about-body">
+              <div class="about-prose">
+                <p>
+                  I'm Orniya, a Software Engineering student with a strong focus on backend development. What draws me most to software is the layer most users never see: designing APIs that make sense, structuring relational databases cleanly, and thinking through how data moves reliably from request to response.
+                </p>
+                <p>
+                  I enjoy turning ideas into practical products that solve real-world problems. I care about writing clear, maintainable code that holds up as a project grows.
+                </p>
+                <p>
+                  I'm continuously sharpening my software engineering fundamentals through hands-on projects and learning by building. Every system I work on teaches me something new about how things actually operate beneath the surface.
+                </p>
+              </div>
+
+              <dl class="about-facts" aria-label="Core areas of interest">
+                <div class="about-fact-card">
+                  <dt>Discipline</dt>
+                  <dd>Software Engineering </dd>
+                </div>
+                <div class="about-fact-card">
+                  <dt>Specialization</dt>
+                  <dd>Backend Development</dd>
+                </div>
+                <div class="about-fact-card">
+                  <dt>Mindset</dt>
+                  <dd>Practical Problem Solving &amp; Continuous Learning</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS & TECHNOLOGIES SECTION -->
+      <section id="skills" class="section" aria-labelledby="skills-title">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">02 · Stack</p>
+              <h2 id="skills-title" class="section-heading">MY TOOLBOX.</h2>
+            </div>
+            <p class="section-lead">
+              The core languages, frameworks, database tools, and utilities I actively use to design, build, and document backend systems.
+            </p>
+          </div>
+
+          <div class="skills-grid" id="skills-grid">
+            <!-- Populated dynamically from js/data.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS SECTION -->
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-header projects-header">
+            <div>
+              <p class="section-eyebrow">03 · Selected Work</p>
+              <h2 id="projects-title" class="section-heading">THINGS I'VE BUILT.</h2>
+            </div>
+
+            <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+              <button
+                type="button"
+                class="filter-btn is-active"
+                role="tab"
+                aria-selected="true"
+                data-filter="all"
+              >
+                All (4)
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                role="tab"
+                aria-selected="false"
+                data-filter="backend"
+              >
+                Backend (3)
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                role="tab"
+                aria-selected="false"
+                data-filter="frontend"
+              >
+                JS &amp; Frontend (1)
+              </button>
+            </div>
+          </div>
+
+          <!-- <p class="placeholder-note">
+            Repository, documentation, and live demo buttons currently use clearly marked placeholders until final URLs are added.
+          </p> -->
+
+          <div id="projects-container">
+            <!-- Populated dynamically from js/data.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="section contact-section" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="contact-layout">
+            <div class="contact-intro-col">
+              <p class="section-eyebrow">04 · Reach Out</p>
+              <h2 id="contact-title" class="section-heading contact-heading">LET'S CONNECT.</h2>
+              <p class="contact-lead">
+                Have an idea, opportunity, or just want to talk about technology? I'd love to hear from you.
+              </p>
+            </div>
+
+            <div class="contact-links-grid">
+              <div class="contact-card contact-card-email">
+                <div class="contact-card-email-info">
+                  <div class="contact-card-header">
+                    <span class="contact-card-label">EMAIL</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true">
+                      <rect x="2" y="4" width="20" height="16"></rect>
+                      <polyline points="22 6 12 13 2 6"></polyline>
+                    </svg>
+                  </div>
+                  <a href="mailto:orniyazeidan@gmail.com" class="contact-card-value" id="email-link">
+                    orniyazeidan@gmail.com
+                  </a>
+                </div>
+                <div class="contact-card-actions">
+                  <a href="mailto:orniyazeidan@gmail.com" class="btn btn-primary btn-sm">Send Email</a>
+                  <button type="button" class="btn btn-secondary btn-sm" id="copy-email-btn">
+                    <span id="copy-email-label">Copy Address</span>
+                  </button>
+                </div>
+              </div>
+
+              <a
+                href="#github-placeholder"
+                class="contact-card contact-card-link"
+                data-link-key="github"
+                aria-label="GitHub profile (placeholder link)"
+              >
+                <div class="contact-card-header">
+                  <span class="contact-card-label">GITHUB</span>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </div>
+                <span class="contact-card-value" data-link-display="github">github.com/&lt;your-username&gt;</span>
+                <!-- <span class="contact-card-meta" data-link-meta="github">Placeholder link · Replace in js/data.js</span> -->
+              </a>
+
+              <a
+                href="#linkedin-placeholder"
+                class="contact-card contact-card-link"
+                data-link-key="linkedin"
+                aria-label="LinkedIn profile (placeholder link)"
+              >
+                <div class="contact-card-header">
+                  <span class="contact-card-label">LINKEDIN</span>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </div>
+                <span class="contact-card-value" data-link-display="linkedin">linkedin.com/in/&lt;your-profile&gt;</span>
+                <!-- <span class="contact-card-meta" data-link-meta="linkedin">Placeholder link · Replace in js/data.js</span> -->
+              </a>
+
+              <a
+                href="#telegram-placeholder"
+                class="contact-card contact-card-link"
+                data-link-key="telegram"
+                aria-label="Telegram profile (placeholder link)"
+              >
+                <div class="contact-card-header">
+                  <span class="contact-card-label">TELEGRAM</span>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </div>
+                <span class="contact-card-value" data-link-display="telegram">@your_username</span>
+                <!-- <span class="contact-card-meta" data-link-meta="telegram">Placeholder handle &amp; URL · Replace in js/data.js</span> -->
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo">ORNIYA ZEIDAN.</a>
+          <p class="footer-tagline">BUILT WITH CURIOSITY &amp; CODE.</p>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer social links">
+          <a href="mailto:orniyazeidan@gmail.com" class="footer-link">Email</a>
+          <a href="#github-placeholder" class="footer-link" data-link-key="github">GitHub</a>
+          <a href="#linkedin-placeholder" class="footer-link" data-link-key="linkedin">LinkedIn</a>
+          <a href="#telegram-placeholder" class="footer-link" data-link-key="telegram">Telegram</a>
+        </nav>
+
+        <p class="footer-copy">&copy; <span id="current-year">2026</span> Orniya Zeidan.</p>
+      </div>
+    </footer>
+
+    <!-- Live toast notification for copy confirmation & placeholder links -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+      <p class="toast-message" id="toast-message"></p>
+      <button type="button" class="toast-close" id="toast-close" aria-label="Dismiss notification">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>
