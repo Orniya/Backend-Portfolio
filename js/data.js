@@ -1,10 +1,3 @@
-/**
- * Editable Portfolio Data & Links
- * --------------------------------------------------------------------------
- * Update your real URLs, skills, and projects right here.
- * Any link left as an empty string ("") automatically behaves as a clearly
- * labeled placeholder until you paste your real URL.
- */
 
 export const PROFILE_LINKS = {
   email: 'orniyazeidan@gmail.com',
