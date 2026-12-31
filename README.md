@@ -1,4 +1,4 @@
-# Orniya Zeidan — Developer Portfolio
+# Developer Portfolio
 
 A single-page, responsive personal developer portfolio built with semantic **HTML5**, **CSS3**, and **Vanilla JavaScript**. Designed with a strictly monochromatic neo-brutalist aesthetic using **Space Grotesk** for headings and **Inter** for body copy.
 
@@ -10,7 +10,6 @@ A single-page, responsive personal developer portfolio built with semantic **HTM
 - **Filterable Project Showcase** — Filter projects between `All`, `Backend Development`, and `JavaScript & Frontend`, with a featured layout for KnowledgeHub.
 - **Direct Contact Actions** — Clickable links for Email (with a copy-to-clipboard button), GitHub, LinkedIn, and Telegram — no nonfunctional contact form.
 - **Accessible by Default** — Skip-to-content link, semantic landmarks, `aria-current`/`aria-expanded`/`aria-pressed` states, visible focus rings, and `prefers-reduced-motion` support.
-- **Single Source of Truth** — All profile links, skills, and project entries live in `js/data.js` for quick updates.
 
 ## Tech Stack
 
@@ -69,13 +68,4 @@ All portfolio data is centralized in **`js/data.js`**:
    - **Output Directory:** `dist`
 4. Click **Deploy**. No environment variables are required.
 
-## Contact
 
-- **Email:** [orniyazeidan@gmail.com](mailto:orniyazeidan@gmail.com)
-- **GitHub:** [github.com/Orniya](https://github.com/Orniya)
-- **LinkedIn:** [linkedin.com/in/orniya](https://www.linkedin.com/in/orniya)
-- **Telegram:** [@itsniya](https://t.me/itsniya)
-
----
-
-Built with curiosity & code.
